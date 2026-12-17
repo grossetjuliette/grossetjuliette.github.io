@@ -25,7 +25,7 @@ ninja.data = [{
           },
         },{id: "nav-supervision",
           title: "Supervision",
-          description: "PhD, research engineer, interns and student projects I supervise or have supervised.",
+          description: "PhD, research engineers, interns and student projects I supervise or have supervised.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/supervision/";
