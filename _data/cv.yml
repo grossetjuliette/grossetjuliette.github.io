@@ -4,7 +4,7 @@ cv:
   email: jgrosset10@gmail.com
   location: Adelaide, South Australia, Australia
   image: ""
-  summary: Post-Doctoral Researcher at Naval Group, hosted in the IRL CROSSING (CNRS) laboratory in Adelaide, Australia. My research covers maritime simulation, multi-agent systems and autonomous robotics in multi-domain environments (aerial, surface and underwater), with a focus on human-vehicle teaming and energy-aware autonomy. I lead the development of LOTUSim, an open-source real-time maritime simulator, and of its energy-oriented extension LOTUSim-Energy.
+  summary: Post-Doctoral Researcher at Naval Group (until January 2027), hosted in the IRL CROSSING (CNRS) laboratory in Adelaide, Australia, then CNRS Post-Doctoral Researcher at IRL CROSSING from March to September 2027. My research covers maritime simulation, multi-agent systems and autonomous robotics in multi-domain environments (aerial, surface and underwater), with a focus on human-vehicle teaming and energy-aware autonomy. I lead the development of LOTUSim, an open-source real-time maritime simulator, and of its energy-oriented extension LOTUSim-Energy.
   social_networks:
     - network: GitHub
       username: grossetjuliette
@@ -15,22 +15,31 @@ cv:
 
   sections:
     Experience:
+      - company: CNRS / IRL CROSSING
+        logos: [irl-crossing.png, cnrs.png]
+        position: Post-Doctoral Researcher
+        location: Adelaide, Australia
+        start_date: 2027-03
+        end_date: 2027-09
+        summary: Post-doctoral position with CNRS at IRL CROSSING, 1 March – 30 September 2027.
+
       - company: Naval Group / IRL CROSSING, CNRS
-        logo: cnrs.png
+        logos: [naval-group.png, irl-crossing.png]
         position: Post-Doctoral Researcher
         location: Adelaide, Australia
         start_date: 2025-02
+        end_date: 2027-01
         summary: Maritime simulation, multi-agent systems and autonomous robotics in multi-domain environments (aerial, surface, underwater).
         highlights:
           - Development of **LOTUSim**, an open-source real-time maritime simulation platform for human-vehicle teaming, and of **LOTUSim-Energy**, its energy-oriented extension developed within the FACET project.
-          - Member of the LOTUSim Technical Committee and co-leader of the Maritime Working Group at IRL CROSSING; in 2026, Naval Group representative on the IRL CROSSING Management Committee, and elected as a non-permanent member of the IRL CROSSING Laboratory Council.
+          - Member of the LOTUSim Technical Committee (until January 2027) and co-leader of the Maritime Working Group at IRL CROSSING; in 2026, Naval Group representative on the IRL CROSSING Management Committee, and elected as a non-permanent member of the IRL CROSSING Laboratory Council.
 
       - company: IMT Atlantique / IRISA
         logo: imt-atlantique.png
         position: Research Engineer
         location: Rennes, France
-        start_date: 2024
-        end_date: 2024
+        start_date: 2024-10
+        end_date: 2024-12
         summary: 3 months on the Alpha Project (Alstef Group), improving the automation of airport baggage transport with a fleet of autonomous industrial vehicles; ideas from my thesis work are reused in this project.
         highlights:
           - Simulation in CARLA of a scenario with vehicles and an infrastructure camera, to demonstrate the value of local cooperation, using my V2X message generation architecture.
@@ -39,8 +48,8 @@ cv:
         logo: ecam-rennes.png
         position: PhD Student
         location: Rennes, France
-        start_date: 2021
-        end_date: 2024
+        start_date: 2021-09
+        end_date: 2024-08
         summary: Collective intelligence strategies for efficient autonomous industrial vehicles (AIVs) in Industry 4.0 contexts, within the EASE team at IRISA.
         highlights:
           - Shared-perception-based obstacle and collision avoidance strategy for AIV fleets.
@@ -51,39 +60,39 @@ cv:
         position: Laboratory Technician
         logo: imt-atlantique.png
         location: Brest, France
-        start_date: 2021
-        end_date: 2021
+        start_date: 2021-08
+        end_date: 2021-08
 
       - company: IMT Atlantique, Lab-STICC
         position: Research Intern
         logo: imt-atlantique.png
         location: Brest, France
-        start_date: 2021
-        end_date: 2021
+        start_date: 2021-02
+        end_date: 2021-07
         summary: 6-month research internship.
 
       - company: ENIB
         logo: enib.png
         position: Pedagogical Tutor
         location: Brest, France
-        start_date: 2021
-        end_date: 2021
-        summary: One semester.
+        start_date: 2021-02
+        end_date: 2021-05
+        summary: One semester (4 months).
 
       - company: INRIA / IRISA
         logo: irisa.png
         position: Assistant Engineer Intern
         location: Rennes, France
-        start_date: 2020
-        end_date: 2020
+        start_date: 2020-03
+        end_date: 2020-07
         summary: 5-month internship.
 
       - company: King Mongkut's University of Technology Thonburi (KMUTT)
         logo: kmutt.png
         position: Technical Intern
         location: Bangkok, Thailand
-        start_date: 2019
-        end_date: 2019
+        start_date: 2019-06
+        end_date: 2019-08
         summary: 3-month internship in the Computer Science Laboratory.
 
     Education:
@@ -132,66 +141,126 @@ cv:
     Qualifications:
       - label: CNU 27
         details: Qualification for Associate Professor (Maître de conférences) positions in Computer Science, Conseil National des Universités (France).
+        details_fr: Qualification aux fonctions de maître de conférences en informatique, Conseil National des Universités (France).
 
     Awards:
       - title: Best Thesis of the SPIN Doctoral School
+        title_fr: Prix de thèse de l'École doctorale SPIN
         date: 2025
         awarder: SPIN Doctoral School
+        awarder_fr: École doctorale SPIN
         authors:
           - "SPIN Doctoral School"
         url: https://ed-spin.doctorat-bretagne.fr/fr/actualites/prix-de-these-2025-decerne-juliette-grosset
         summary: Selection covering PhD theses defended over the 2024-2025 period (approx. 160 candidates), decided by a jury of 13 members.
+        summary_fr: Sélection parmi les thèses soutenues sur la période 2024-2025 (environ 160 candidats), par un jury de 13 membres.
 
       - title: Best Paper Award
+        title_fr: Prix du meilleur article
         date: 2024
         awarder: ASPAI 2024
         authors:
           - "ASPAI 2024"
         summary: 6th International Conference on Advances in Signal Processing and Artificial Intelligence, Funchal, Portugal.
+        summary_fr: 6e Conférence internationale sur les avancées en traitement du signal et intelligence artificielle, Funchal, Portugal.
 
       - title: Best Presentation Award (ex aequo)
+        title_fr: Prix de la meilleure présentation (ex aequo)
         date: 2024
         awarder: Colloque IMT 2024
         authors:
           - "Colloque IMT 2024"
         summary: "Aix-Marseille-Provence. Topic: Responsible Future Industry."
+        summary_fr: "Aix-Marseille-Provence. Thème : Industrie du futur responsable."
 
       - title: 4th Prize - Ma Thèse en 180 secondes
+        title_fr: 4e prix - Ma Thèse en 180 secondes
         date: 2024
         awarder: Ma Thèse en 180 secondes, Rennes qualification round
+        awarder_fr: Ma Thèse en 180 secondes, sélection de Rennes
         authors:
           - "Ma Thèse en 180 secondes, Rennes qualification round"
         url: https://www.youtube.com/live/boeOIIVBo8c?t=2219
         summary: Followed by participation in the regional final in Brest.
+        summary_fr: Suivi de la participation à la finale régionale à Brest.
 
       - title: Best Poster Award (ex aequo)
+        title_fr: Prix du meilleur poster (ex aequo)
         date: 2022
         awarder: Colloque IMT 2022
         authors:
           - "Colloque IMT 2022"
         summary: "Palaiseau. Topic: Information sciences for new mobilities."
+        summary_fr: "Palaiseau. Thème : Sciences de l'information pour les nouvelles mobilités."
 
     International Mobility:
-      - label: "2025-2026"
-        details: Adelaide, Australia (2 years) - Post-Doctoral Researcher, IRL CROSSING / Naval Group.
-      - label: "2025"
-        details: Singapore (1 week, August 2025) - visit to the Naval Group Center of Excellence.
-      - label: "2023"
-        details: Tokyo, Japan (3 months) - PhD research mobility, Tsukada Laboratory, University of Tokyo.
-      - label: "2019"
-        details: Bangkok, Thailand (3 months) - research internship, KMUTT.
-      - label: "2018"
-        details: Sherbrooke, Canada (4 months) - academic exchange semester.
+      - title: Adelaide, Australia
+        title_fr: Adélaïde, Australie
+        date: 2025-2027
+        awarder: Post-Doctoral Researcher, IRL CROSSING / Naval Group, then CNRS
+        awarder_fr: Chercheuse post-doctorante, IRL CROSSING / Naval Group, puis CNRS
+        authors:
+          - "IRL CROSSING / Naval Group, then CNRS"
+        summary: Feb 2025 – Jan 2027 (Naval Group), then Mar – Sep 2027 (CNRS).
+        summary_fr: Février 2025 – janvier 2027 (Naval Group), puis mars – septembre 2027 (CNRS).
+      - title: Singapore
+        title_fr: Singapour
+        date: 2025
+        awarder: Visit to the Naval Group Center of Excellence
+        awarder_fr: Visite du centre d'excellence de Naval Group
+        authors:
+          - "Naval Group"
+        summary: 1 week, August 2025.
+        summary_fr: 1 semaine, août 2025.
+      - title: Tokyo, Japan
+        title_fr: Tokyo, Japon
+        date: 2023
+        awarder: PhD research mobility, Tsukada Laboratory, University of Tokyo
+        awarder_fr: Mobilité de recherche doctorale, laboratoire Tsukada, Université de Tokyo
+        authors:
+          - "University of Tokyo"
+        summary: 3 months.
+        summary_fr: 3 mois.
+      - title: Bangkok, Thailand
+        title_fr: Bangkok, Thaïlande
+        date: 2019
+        awarder: Research internship, King Mongkut's University of Technology Thonburi (KMUTT)
+        awarder_fr: Stage de recherche, King Mongkut's University of Technology Thonburi (KMUTT)
+        authors:
+          - "KMUTT"
+        summary: 3 months.
+        summary_fr: 3 mois.
+      - title: Sherbrooke, Canada
+        title_fr: Sherbrooke, Canada
+        date: 2018
+        awarder: Academic exchange semester, Université de Sherbrooke
+        awarder_fr: Semestre d'échange universitaire, Université de Sherbrooke
+        authors:
+          - "Université de Sherbrooke"
+        summary: 4 months.
+        summary_fr: 4 mois.
 
     Research Interests:
       - label: Keywords
         details: Distributed systems, robotics, artificial intelligence, simulation, cooperative autonomy, maritime context, ITS context, human-in-the-loop.
 
     Grants:
-      - label: "2026-2027"
-        details: "[Member] LOTUSim-Energy - FACET (French and Australian Government funding). Maritime and energy.<br>Approx. 135 k€."
-      - label: "2025"
-        details: "[Member] LOTUSim-Energy - FACET, in collaboration with Reuniwatt. Maritime and energy.<br>Approx. 50 k AUD."
+      - title: LOTUSim-Energy - FACET
+        date: 2026-2027
+        awarder: French and Australian Government funding
+        awarder_fr: Financement des gouvernements français et australien
+        authors:
+          - "French and Australian Governments"
+        summary: Member · Maritime and energy · approx. 135 k€.
+        summary_fr: Membre · Maritime et énergie · environ 135 k€.
+      - title: LOTUSim-Energy - FACET
+        date: 2025
+        awarder: In collaboration with Reuniwatt
+        awarder_fr: En collaboration avec Reuniwatt
+        authors:
+          - "Reuniwatt"
+        summary: Member · Maritime and energy · approx. 50 k AUD.
+        summary_fr: Membre · Maritime et énergie · environ 50 k AUD.
 
     Leadership and Committees:
       - label: 2026 - present
@@ -201,6 +270,8 @@ cv:
       - label: 2026 - present
         details: Co-leader, Maritime Working Group, IRL CROSSING (Australia).
       - label: 2025 - present
+        details: Set-up and Admin, IRL CROSSING GitHub organisation and Discord; GitHub website irl-crossing-cnrs.github.io.
+      - label: 2025 - 2027
         details: Member, LOTUSim Technical Committee (Naval Group).
       - label: "2025"
         details: Leader of the LOTUSim open-source release - Naval Group's first open-source simulator.
@@ -225,32 +296,34 @@ cv:
         highlights:
           - Internal simulation for adaptive human–robot engagement.
       - name: Marie Dubromel
-        date: 2025-2026
+        date: 2025-2027
         current: true
         summary: "Research Engineer, Naval Group · IRL CROSSING"
         highlights:
           - LOTUSim and LOTUSim-Energy.
+      - name: Maëlys Cormont
+        date: 2026-2027
+        current: true
+        summary: "Research Engineer, CNRS · IRL CROSSING — 06 Nov 2026 – 06 Aug 2027"
+        highlights:
+          - LOTUSim-Energy (FACET project).
       - name: Loris Cazaux
         date: 2026
-        current: true
         summary: "Engineering apprentice (IT), ESIGELEC / RTE (France) — 5.5 months, supervision 100 % · IRL CROSSING"
         highlights:
           - Towards an abstract and modular architecture for LOTUSim-Energy.
       - name: Baptiste Piar
         date: 2026
-        current: true
         summary: "Master, Mines Paris – PSL — 5 months, supervision 50 % · IRL CROSSING"
         highlights:
           - Building a controller baseline for AUVs — from PID towards MPC under flowing currents.
       - name: Ella James
         date: 2026
-        current: true
         summary: "Bachelor of Mathematical Sciences, Flinders University (Australia) — 3 months, supervision 50 % · IRL CROSSING"
         highlights:
           - Development and comparison of wind models for simulating wind turbine energy output.
       - name: Riley Morrison
         date: 2026
-        current: true
         summary: "Bachelor of Computer Science, Flinders University (Australia) — 06 Jul – 11 Dec 2026, supervision 50 % · IRL CROSSING"
         highlights:
           - Migration of vision-based SLAM pipeline to ROS2 for lunar rover navigation, validation and deployment.
@@ -262,25 +335,21 @@ cv:
           - Real-time MHE-based MPC for AUV trajectory tracking under time-varying currents — simulation and experimental validation.
       - name: Hayato Donoghue
         date: 2026
-        current: true
         summary: "Bachelor of IT (Game Development), Flinders University (Australia) — 27 Jul – 09 Nov 2026, supervision 50 % · IRL CROSSING"
         highlights:
           - LOTUSim development and enhancement through game design, simulation content creation and environment development. Focus on simulator experience, visual design, scene refinement, training scenarios, realism, user experience, visual consistency and optimisation.
       - name: Bevan Shajan
         date: 2026
-        current: true
         summary: "Bachelor of Engineering (Robotics) (Honours), Flinders University (Australia) — 27 Jul – 14 Dec 2026, supervision 50 % · IRL CROSSING"
         highlights:
           - Integration of crack detection algorithms into LOTUSim, exploration of event cameras for crack and corrosion detection, comparison of detection approaches through simulation and potential real-world experiments, and enhancement of LOTUSim for maritime inspection research.
       - name: Gechhai Thornthea
         date: 2026
-        current: true
         summary: "Bachelor of Computer Science, Adelaide University — 11 Aug – 13 Nov 2026, supervision 50 % · IRL CROSSING"
         highlights:
           - Integration of Gymnasium into LOTUSim.
       - name: Adelaide University project group
         date: 2026
-        current: true
         summary: "5 students — supervision 50 % · Adelaide University"
         highlights:
           - Integration of Pixhawk-based drone systems into LOTUSim using ROS 2 and Gazebo, enabling manual control and mission-based simulation.

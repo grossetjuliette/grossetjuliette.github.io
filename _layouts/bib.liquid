@@ -25,6 +25,29 @@
           <abbr class="badge rounded w-100">{{ entry.abbr }}</abbr>
         {% endif %}
       {% endif %}
+      {%- comment -%} Journal quartile (Q1, Q2) or conference rank (A, B), under the venue badge {%- endcomment -%}
+      {%- if entry.rank -%}
+        {%- assign rank_first = entry.rank | slice: 0 -%}
+        <div class="rank-badge">
+          {%- if rank_first == 'Q' -%}
+            {{ entry.rank }}
+          {%- else -%}
+            <span class="lang-en">Rank {{ entry.rank }}</span><span class="lang-fr">Rang {{ entry.rank }}</span>
+          {%- endif -%}
+        </div>
+      {%- endif -%}
+      {%- if entry.award_name -%}
+        {%- case entry.award_name -%}
+          {%- when 'Best Paper' -%}{%- assign award_fr = 'Meilleur article' -%}
+          {%- when 'Best Presentation' -%}{%- assign award_fr = 'Meilleure présentation' -%}
+          {%- when 'Best Poster' -%}{%- assign award_fr = 'Meilleur poster' -%}
+          {%- when 'Best Thesis' -%}{%- assign award_fr = 'Prix de thèse' -%}
+          {%- else -%}{%- assign award_fr = entry.award_name -%}
+        {%- endcase -%}
+        <div class="award-badge">
+          <i class="fa-solid fa-trophy"></i> <span class="lang-en">{{ entry.award_name }}</span><span class="lang-fr">{{ award_fr }}</span>
+        </div>
+      {%- endif -%}
       {% if entry.preview %}
         {% if entry.preview contains '://' %}
           <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
@@ -182,10 +205,18 @@
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
       {{ periodical | strip }}
+      {%- if entry.status -%}
+        <span class="pill pill-status">{{ entry.status }}</span>
+      {%- endif -%}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
     </div>
+    {%- if entry.award_detail -%}
+      <div class="award-detail">
+        <i class="fa-solid fa-trophy"></i> <span class="lang-en">{{ entry.award_detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span><span class="lang-fr">{{ entry.award_detail_fr | default: entry.award_detail | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span>
+      </div>
+    {%- endif -%}
 
     <!-- Links/Buttons -->
     <div class="links">

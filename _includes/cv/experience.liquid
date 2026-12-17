@@ -17,17 +17,70 @@
             {% if entry.end_date %}{{ entry.end_date }}{% elsif entry.endDate %}{{ entry.endDate }}{% endif %}
           {% endcapture %}
 
+          {% comment %}
+            Dates are "YYYY" or "YYYY-MM". The badge shows the years; when a month is given,
+            the full dates are shown underneath in smaller text, in English and French.
+          {% endcomment %}
+          {% assign months_en = 'Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec' | split: ',' %}
+          {% assign months_fr = 'janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc.' | split: ',' %}
+          {% assign date_en = '' %}
+          {% assign date_fr = '' %}
+          {% assign years = '' %}
+          {% assign has_month = false %}
           {% if start_date != '' %}
-            {% comment %} Extract year only from dates like "1933-01-01" or just use "1933" as is {% endcomment %}
-            {% assign startDate = start_date | strip | split: '-' | first %}
-            {% assign endDate = end_date | strip | split: '-' | first | default: 'present' %}
-            {% if startDate == endDate %}
-              {% assign date = startDate %}
-            {% else %}
-              {% assign date = startDate | append: ' – ' | append: endDate %}
+            {% assign sp = start_date | strip | split: '-' %}
+            {% assign sy = sp[0] %}
+            {% assign sm_en = '' %}
+            {% assign sm_fr = '' %}
+            {% if sp[1] %}
+              {% assign si = sp[1] | plus: 0 | minus: 1 %}
+              {% assign sm_en = months_en[si] | append: ' ' %}
+              {% assign sm_fr = months_fr[si] | append: ' ' %}
+              {% assign has_month = true %}
             {% endif %}
-          {% else %}
-            {% assign date = '' %}
+            {% assign start_en = sm_en | append: sy %}
+            {% assign start_fr = sm_fr | append: sy %}
+
+            {% assign end_clean = end_date | strip %}
+            {% if end_clean == '' %}
+              {% assign end_en = 'present' %}
+              {% assign end_fr = 'présent' %}
+              {% assign ey = '' %}
+              {% assign em_en = '' %}
+              {% assign em_fr = '' %}
+            {% else %}
+              {% assign ep = end_clean | split: '-' %}
+              {% assign ey = ep[0] %}
+              {% assign em_en = '' %}
+              {% assign em_fr = '' %}
+              {% if ep[1] %}
+                {% assign ei = ep[1] | plus: 0 | minus: 1 %}
+                {% assign em_en = months_en[ei] | append: ' ' %}
+                {% assign em_fr = months_fr[ei] | append: ' ' %}
+                {% assign has_month = true %}
+              {% endif %}
+              {% assign end_en = em_en | append: ey %}
+              {% assign end_fr = em_fr | append: ey %}
+            {% endif %}
+
+            {% if ey == '' %}
+              {% assign years = sy | append: ' – present' %}
+            {% elsif sy == ey %}
+              {% assign years = sy %}
+            {% else %}
+              {% assign years = sy | append: ' – ' | append: ey %}
+            {% endif %}
+
+            {% if start_en == end_en %}
+              {% assign date_en = start_en %}
+              {% assign date_fr = start_fr %}
+            {% elsif sy == ey and sm_en != '' and em_en != '' %}
+              {% assign date_en = sm_en | strip | append: ' – ' | append: end_en %}
+              {% assign date_fr = sm_fr | strip | append: ' – ' | append: end_fr %}
+            {% else %}
+              {% assign date_en = start_en | append: ' – ' | append: end_en %}
+              {% assign date_fr = start_fr | append: ' – ' | append: end_fr %}
+            {% endif %}
           {% endif %}
 
           {% include cv/logo.liquid %}
@@ -36,9 +89,16 @@
             <tbody>
               <tr>
                 <td>
-                  <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ date }}</span>
+                  <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">{{ years }}</span>
                 </td>
               </tr>
+              {% if has_month %}
+                <tr>
+                  <td>
+                    <p class="cv-months"><span class="lang-en">{{ date_en }}</span><span class="lang-fr">{{ date_fr }}</span></p>
+                  </td>
+                </tr>
+              {% endif %}
               {% capture location %}
                 {% if entry.location %}{{ entry.location }}{% endif %}
               {% endcapture %}

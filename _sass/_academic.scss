@@ -156,11 +156,26 @@
   }
 
   .yr {
-    flex: 0 0 4.5rem;
+    flex: 0 0 5.5rem;
+    white-space: nowrap;
     color: var(--global-text-color-light);
     font-size: 0.9rem;
     font-variant-numeric: tabular-nums;
     padding-top: 0.05rem;
+  }
+
+  // Second-line details under an entry, as bullet points
+  .yr-sub {
+    margin: 0.2rem 0 0 1.1rem;
+    padding: 0;
+    list-style: disc;
+    font-size: 0.92em;
+
+    li {
+      display: list-item;
+      padding: 0;
+      border-bottom: none;
+    }
   }
 }
 
@@ -275,6 +290,26 @@
 
   .cv-logo-mono {
     font-size: 0.6rem;
+  }
+
+  // Two institution logos side by side (e.g. Naval Group + IRL CROSSING)
+  .cv-logo-group {
+    display: flex;
+    justify-content: center;
+    gap: 0.25rem;
+    margin-bottom: 0.2rem;
+
+    .cv-logo {
+      margin: 0;
+    }
+  }
+
+  // Full month-and-year dates, under the year badge
+  .cv-months {
+    margin: 0.15rem 0 0;
+    font-size: 0.75rem;
+    color: var(--global-text-color-light);
+    white-space: nowrap;
   }
 
   h6.title {
@@ -1023,6 +1058,56 @@
   }
 }
 
+.pill.pill-status {
+  background: rgba(56, 161, 105, 0.15);
+  color: #2f855a;
+
+  html[data-theme="dark"] & {
+    color: #68d391;
+  }
+}
+
+.publications .abbr .rank-badge,
+.publications .abbr .award-badge {
+  display: block;
+  width: fit-content;
+  margin: 0.35rem auto 0;
+  padding: 0.05rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.publications .abbr .rank-badge {
+  background: var(--global-accent-soft);
+  color: var(--global-theme-color);
+}
+
+.publications .abbr .award-badge {
+  background: rgba(214, 158, 46, 0.15);
+  color: #b7791f;
+
+  html[data-theme="dark"] & {
+    color: #f6c453;
+  }
+}
+
+.publications .award-detail {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 0.9rem;
+  color: #b7791f;
+
+  html[data-theme="dark"] & {
+    color: #f6c453;
+  }
+}
+
+.publications .periodical .pill {
+  margin-left: 0.4rem;
+  vertical-align: 0.1em;
+}
+
 .pill.pill-award {
   background: rgba(214, 158, 46, 0.15);
   color: #b7791f;
@@ -1030,6 +1115,13 @@
   html[data-theme="dark"] & {
     color: #f6c453;
   }
+}
+
+// Rank / quality column: one pill per line, left-aligned
+.pub-summary td:nth-child(3) .pill {
+  display: block;
+  width: fit-content;
+  margin: 0.15rem 0;
 }
 
 .pub-summary th.num {
@@ -1368,6 +1460,12 @@
 html:not([data-lang="fr"]) .lang-fr,
 html[data-lang="fr"] .lang-en {
   display: none !important;
+}
+
+// _typography.scss colours every span; in a linked CV title the translation keeps the link colour.
+h6.title a .lang-en,
+h6.title a .lang-fr {
+  color: inherit;
 }
 
 #lang-toggle {

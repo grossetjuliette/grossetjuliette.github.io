@@ -1,11 +1,24 @@
 {% comment %}
   Institution mark shown next to a CV entry.
-  Uses `entry.logo` (a file in assets/img/logos/) when one is available, and falls
+  Uses `entry.logos` (a list of files in assets/img/logos/, shown side by side) or
+  `entry.logo` (a single file) when one is available, and falls
   back to a monogram built from `entry.short` otherwise. Renders nothing if neither
   is set, so entries without a mark still lay out correctly.
 {% endcomment %}
 
-{% if entry.logo %}
+{% if entry.logos %}
+  <div class="cv-logo-group">
+    {% for logo in entry.logos %}
+      <div class="cv-logo">
+        <img
+          src="{{ logo | prepend: '/assets/img/logos/' | relative_url }}"
+          alt="{{ entry.company | default: entry.institution }} logo"
+          loading="lazy"
+        >
+      </div>
+    {% endfor %}
+  </div>
+{% elsif entry.logo %}
   <div class="cv-logo">
     <img
       src="{{ entry.logo | prepend: '/assets/img/logos/' | relative_url }}"

@@ -1,5 +1,7 @@
 {% comment %}
-  Unified awards entry renderer for both formats
+  Unified awards entry renderer for both formats.
+  Also used for International Mobility and Grants. Optional title_fr, awarder_fr and
+  summary_fr fields are shown by the language toggle.
 {% endcomment %}
 
 <ul class="card-text font-weight-light list-group list-group-flush">
@@ -10,6 +12,26 @@
           {% if entry.date %}{{ entry.date }}{% endif %}
         {% endcapture %}
 
+        {% capture body %}
+          {% if entry.title %}
+            <h6 class="title font-weight-bold ml-1 ml-md-4">
+              {%- if entry.url %}<a href="{{ entry.url }}">{% endif -%}
+              {%- include t.liquid en=entry.title fr=entry.title_fr -%}
+              {%- if entry.url %}</a>{% endif -%}
+            </h6>
+          {% endif %}
+
+          {% if entry.awarder %}
+            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{% include t.liquid en=entry.awarder fr=entry.awarder_fr %}</h6>
+          {% endif %}
+
+          {% if entry.summary %}
+            {% assign summary_en = entry.summary | markdownify | remove: '<p>' | remove: '</p>' | strip %}
+            {% assign summary_fr = entry.summary_fr | default: entry.summary | markdownify | remove: '<p>' | remove: '</p>' | strip %}
+            <p class="ml-1 ml-md-4">{% include t.liquid en=summary_en fr=summary_fr %}</p>
+          {% endif %}
+        {% endcapture %}
+
         {% if start_date != '' %}
           <div class="col-xs-2 col-sm-2 col-md-2 text-center">
             <table class="table-cv">
@@ -17,7 +39,7 @@
                 <tr>
                   <td>
                     <span class="badge font-weight-bold danger-color-dark text-uppercase align-middle" style="min-width: 75px">
-                      {{- start_date | split: '-' | slice: 0, 1 | join: '' -}}
+                      {{- start_date | strip | replace: '-', ' – ' -}}
                     </span>
                   </td>
                 </tr>
@@ -25,39 +47,11 @@
             </table>
           </div>
           <div class="col-xs-10 col-sm-10 col-md-10 mt-2 mt-md-0">
-            {% if entry.url %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">
-                <a href="{{ entry.url }}">{{ entry.title }}</a>
-              </h6>
-            {% elsif entry.title %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
-            {% endif %}
-
-            {% if entry.awarder %}
-              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
-            {% endif %}
-
-            {% if entry.summary %}
-              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
-            {% endif %}
+            {{ body }}
           </div>
         {% else %}
           <div class="col-xs-12 col-sm-12 col-md-12">
-            {% if entry.url %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">
-                <a href="{{ entry.url }}">{{ entry.title }}</a>
-              </h6>
-            {% elsif entry.title %}
-              <h6 class="title font-weight-bold ml-1 ml-md-4">{{ entry.title }}</h6>
-            {% endif %}
-
-            {% if entry.awarder %}
-              <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ entry.awarder }}</h6>
-            {% endif %}
-
-            {% if entry.summary %}
-              <p class="ml-1 ml-md-4">{{ entry.summary | markdownify | remove: '<p>' | remove: '</p>' }}</p>
-            {% endif %}
+            {{ body }}
           </div>
         {% endif %}
       </div>

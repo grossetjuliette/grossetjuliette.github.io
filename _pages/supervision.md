@@ -3,15 +3,15 @@ layout: page
 permalink: /supervision/
 title: Supervision
 title_fr: Encadrement
-description: PhD, research engineer, interns and student projects I supervise or have supervised.
-description_fr: Doctorant, ingénieure de recherche, stagiaires et projets étudiants que j'encadre ou ai encadrés.
+description: PhD, research engineers, interns and student projects I supervise or have supervised.
+description_fr: Doctorant, ingénieures de recherche, stagiaires et projets étudiants que j'encadre ou ai encadrés.
 nav: true
 nav_order: 3
 ---
 
 <div class="stat-row">
   <div class="stat"><span class="stat-value">1</span><span class="stat-label">{% include t.liquid en="PhD student<br>(co-supervision)" fr="doctorant<br>(co-encadrement)" %}</span></div>
-  <div class="stat"><span class="stat-value">1</span><span class="stat-label">{% include t.liquid en="research<br>engineer" fr="ingénieure<br>de recherche" %}</span></div>
+  <div class="stat"><span class="stat-value">2</span><span class="stat-label">{% include t.liquid en="research<br>engineers" fr="ingénieures<br>de recherche" %}</span></div>
   <div class="stat"><span class="stat-value">13</span><span class="stat-label">{% include t.liquid en="interns<br>(7 Master, 6 Bachelor)" fr="stagiaires<br>(7 Master, 6 Licence)" %}</span></div>
   <div class="stat"><span class="stat-value">3</span><span class="stat-label">{% include t.liquid en="student<br>project groups" fr="groupes de<br>projets étudiants" %}</span></div>
 </div>
@@ -32,9 +32,14 @@ nav_order: 3
 
 <div class="entry-list">
   <div class="entry">
-    <div class="entry-head"><span class="entry-name">Marie Dubromel</span><span class="entry-date">2025 – 2026</span></div>
+    <div class="entry-head"><span class="entry-name">Marie Dubromel</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">2025 – 2027</span></div>
     <div class="entry-topic">LOTUSim {% include t.liquid en="and" fr="et" %} LOTUSim-Energy</div>
     <div class="entry-meta">{% include t.liquid en="Research Engineer" fr="Ingénieure de recherche" %}, Naval Group · IRL CROSSING, Adelaide</div>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><span class="entry-name">Maëlys Cormont</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Nov 2026 – Aug 2027</span></div>
+    <div class="entry-topic">LOTUSim-Energy ({% include t.liquid en="FACET project" fr="projet FACET" %})</div>
+    <div class="entry-meta">{% include t.liquid en="Research Engineer" fr="Ingénieure de recherche" %}, CNRS · IRL CROSSING, Adelaide</div>
   </div>
 </div>
 
@@ -82,29 +87,29 @@ nav_order: 3
 
 <div class="entry-list">
   <div class="entry">
-    <div class="entry-head"><span class="entry-name">Kartikeya Dashora</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Jul 2026 – Jan 2027</span></div>
+    <div class="entry-head"><span class="entry-name">Kartikeya Dashora</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">2026 – 2027 · {% include t.liquid en="6 months" fr="6 mois" %}</span></div>
     <div class="entry-topic">Real-time MHE-based MPC for AUV trajectory tracking under time-varying currents — simulation and experimental validation</div>
     <div class="entry-meta">Bachelor of Engineering (Robotics), Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
   </div>
   <div class="entry">
-    <div class="entry-head"><span class="entry-name">Riley Morrison</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Jul – Dec 2026</span></div>
-    <div class="entry-topic">Migration of a vision-based SLAM pipeline to ROS 2 for lunar rover navigation, validation and deployment</div>
-    <div class="entry-meta">Bachelor of Computer Science, Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
-  </div>
-  <div class="entry">
-    <div class="entry-head"><span class="entry-name">Bevan Shajan</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Jul – Dec 2026</span></div>
-    <div class="entry-topic">Integration of crack detection algorithms into LOTUSim; event cameras for crack and corrosion detection</div>
-    <div class="entry-meta">Bachelor of Engineering (Robotics) (Honours), Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
-  </div>
-  <div class="entry">
-    <div class="entry-head"><span class="entry-name">Hayato Donoghue</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Jul – Nov 2026</span></div>
+    <div class="entry-head"><span class="entry-name">Hayato Donoghue</span><span class="entry-date">2026 · {% include t.liquid en="3.5 months" fr="3,5 mois" %}</span></div>
     <div class="entry-topic">LOTUSim development through game design, simulation content creation and environment development</div>
     <div class="entry-meta">Bachelor of IT (Game Development), Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
   </div>
   <div class="entry">
-    <div class="entry-head"><span class="entry-name">Gechhai Thornthea</span><span class="badge-ongoing">{% include t.liquid en="ongoing" fr="en cours" %}</span><span class="entry-date">Aug – Nov 2026</span></div>
+    <div class="entry-head"><span class="entry-name">Gechhai Thornthea</span><span class="entry-date">2026 · {% include t.liquid en="3 months" fr="3 mois" %}</span></div>
     <div class="entry-topic">Integration of Gymnasium into LOTUSim</div>
     <div class="entry-meta">Bachelor of Computer Science, Adelaide University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><span class="entry-name">Riley Morrison</span><span class="entry-date">2026 · {% include t.liquid en="5 months" fr="5 mois" %}</span></div>
+    <div class="entry-topic">Migration of a vision-based SLAM pipeline to ROS 2 for lunar rover navigation, validation and deployment</div>
+    <div class="entry-meta">Bachelor of Computer Science, Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
+  </div>
+  <div class="entry">
+    <div class="entry-head"><span class="entry-name">Bevan Shajan</span><span class="entry-date">2026 · {% include t.liquid en="5 months" fr="5 mois" %}</span></div>
+    <div class="entry-topic">Integration of crack detection algorithms into LOTUSim; event cameras for crack and corrosion detection</div>
+    <div class="entry-meta">Bachelor of Engineering (Robotics) (Honours), Flinders University · IRL CROSSING · {% include t.liquid en="supervision" fr="encadrement" %} 50 %</div>
   </div>
   <div class="entry">
     <div class="entry-head"><span class="entry-name">Ella James</span><span class="entry-date">2026 · {% include t.liquid en="3 months" fr="3 mois" %}</span></div>

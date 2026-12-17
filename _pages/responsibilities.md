@@ -18,7 +18,9 @@ nav_order: 5
       <li><span class="yr">2026 –</span><span><span class="lang-en">Elected non-permanent member, Laboratory Council, </span><span class="lang-fr">Membre élue (non permanente) du conseil de laboratoire, </span><strong>IRL CROSSING</strong></span></li>
       <li><span class="yr">2026 –</span><span><span class="lang-en">Co-leader, Maritime Working Group, </span><span class="lang-fr">Co-responsable du groupe de travail Maritime, </span><strong>IRL CROSSING</strong></span></li>
       <li><span class="yr">2026</span><span><span class="lang-en">Naval Group representative, Management Committee, </span><span class="lang-fr">Représentante de Naval Group au comité de direction, </span><strong>IRL CROSSING</strong></span></li>
-      <li><span class="yr">2025 –</span><span><span class="lang-en">Member, <strong>LOTUSim Technical Committee</strong> (Naval Group)</span><span class="lang-fr">Membre du <strong>comité technique LOTUSim</strong> (Naval Group)</span></span></li>
+      <li><span class="yr">2025 –</span><div><span class="lang-en">Set-up and Admin of the GitHub organisation and the Discord, </span><span class="lang-fr">Mise en place et administration de l'organisation GitHub et du Discord, </span><strong>IRL CROSSING</strong>
+        <ul class="yr-sub"><li><span class="lang-en">GitHub website: </span><span class="lang-fr">Site web GitHub : </span><a href="https://irl-crossing-cnrs.github.io/">irl-crossing-cnrs.github.io</a></li></ul></div></li>
+      <li><span class="yr">2025 – 2027</span><span><span class="lang-en">Member, LOTUSim Technical Committee, </span><span class="lang-fr">Membre du comité technique LOTUSim, </span><strong>Naval Group</strong></span></li>
       <li><span class="yr">2025</span><span><span class="lang-en">Leader of the <strong>LOTUSim open-source release</strong> — <strong>Naval Group's first open-source simulator</strong></span><span class="lang-fr">Leader de la <strong>publication open source de LOTUSim</strong>, 1<sup>er</sup> simulateur open source de Naval Group</span></span></li>
     </ul>
 </section>
